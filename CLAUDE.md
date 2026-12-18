@@ -2,7 +2,7 @@
 
 # Directrices Específicas para Claude Code
 
-Este archivo complementa a [AGENTS.md](file:///C:/Users/Andy/Desktop/Proyectos%20extras/agent-blueprint/AGENTS.md) con instrucciones optimizadas para la ejecución de **Claude Code**.
+Este archivo complementa a [AGENTS.md](AGENTS.md) con instrucciones optimizadas para la ejecución de **Claude Code**.
 
 ---
 

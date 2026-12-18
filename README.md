@@ -4,6 +4,11 @@
 >
 > Creado y mantenido por [AndyMartinezAparicio](https://github.com/AndyMartinezAparicio).
 
+
+<p align="center">
+  <img src=".github/assets/flujo.png" alt="Flujo de trabajo: idea, BOOTSTRAP, docs, tareas ODD, revisión, merge y release" width="100%">
+</p>
+
 ---
 
 ## 🧭 Filosofía Central
@@ -74,7 +79,7 @@ Utiliza esta plantilla para arrancar un desarrollo limpio con la estructura de i
 ### Modo 2 — Mejorar o ampliar esta plantilla
 Si deseas contribuir o personalizar el propio sistema Agent Blueprint:
 1. Abre la raíz de `agent-blueprint` con tu agente de IA.
-2. El agente detectará automáticamente el contexto dual definido en [AGENTS.md](file:///C:/Users/Andy/Desktop/Proyectos%20extras/agent-blueprint/AGENTS.md).
+2. El agente detectará automáticamente el contexto dual definido en [AGENTS.md](AGENTS.md).
 3. Consulta `docs/plan/roadmap.md` para trabajar en la creación de nuevos perfiles de plataforma (`profiles/web-react.md`, `profiles/desktop-tauri.md`), refinar habilidades de Gentle AI o perfeccionar las directrices de orquestación.
 
 ---
@@ -91,7 +96,7 @@ agent-blueprint/
 ├── README.md                      # Este documento
 ├── docs/                          # Documentación del sistema y hoja de ruta
 │   ├── plan/                      # Roadmap y evolución de la plantilla
-│   └── architecture/              # Principios de diseño del blueprint
+│   └── arquitectura/              # Principios de diseño y decisiones (ADR)
 ├── profiles/                      # Perfiles técnicos por plataforma
 │   └── mobile-flutter-store.md    # Perfil Mobile Flutter (Offline-First, Store-ready)
 └── skeleton/                      # Esqueleto limpio para instanciar nuevos proyectos
