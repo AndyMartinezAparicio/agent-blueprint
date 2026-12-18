@@ -2,7 +2,7 @@
 
 > **Plantilla y sistema de ingeniería guiada por documentación para desarrollar proyectos de software con agentes de IA (Claude Code, Antigravity, Cursor, OpenCode) y el ecosistema Gentle AI (ODD, RDD, Engram, CodeGraph).**
 >
-> Creado y mantenido por [AndyMartinezAparicio](https://github.com/AndyMartinezAparicio).
+> Creado y mantenido por [Andy Martínez-Aparicio González](https://github.com/AndyMartinezAparicio).
 
 
 <p align="center">
@@ -33,7 +33,7 @@ Agent Blueprint parte de una premisa fundamental: **la IA es un acelerador de ej
 ### 4. Arquitectura Núcleo + Esqueleto (`skeleton/`) + Perfiles (`profiles/`)
 - **Separación de responsabilidades**: Las reglas operativas universales para agentes se mantienen desacopladas de las particularidades de cada stack tecnológico.
 - `skeleton/`: Plantilla limpia y agnóstica de plataforma lista para iniciar cualquier proyecto de software.
-- `profiles/`: Directrices y buenas prácticas especializadas por ecosistema. Actualmente incluye el perfil probado en producción `profiles/mobile-flutter-store.md`, preparado para expandirse a perfiles Web, Backend y Escritorio.
+- `profiles/`: Directrices y buenas prácticas especializadas por ecosistema. Actualmente incluye el perfil `profiles/mobile-flutter-store.md` (apps Flutter offline-first listas para publicar en tiendas), preparado para expandirse a perfiles Web, Backend y Escritorio.
 
 ---
 
@@ -140,4 +140,4 @@ Antes de autorizar cualquier propuesta arquitectónica o bloque de código signi
 
 ## 📄 Licencia y Créditos
 
-Desarrollado con altos estándares de ingeniería por **Andy Martinez Aparicio**. Distribuido bajo licencia MIT. Las contribuciones orientadas a expandir perfiles y optimizar flujos de trabajo con agentes son bienvenidas siguiendo el **Modo 2**.
+Creado por **Andy Martínez-Aparicio González**. Distribuido bajo licencia MIT. Las contribuciones orientadas a expandir perfiles y optimizar flujos de trabajo con agentes son bienvenidas siguiendo el **Modo 2**.
